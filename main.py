@@ -1,4 +1,4 @@
-"""AI stocks versus Bitcoin one-liner, first draft after Gemini review.
+"""AI stocks versus Bitcoin one-liner, revised after Gemini review.
 
 Gemini said compute beats speculation; the line commits to AI
 stocks and names what they actually sell."""
