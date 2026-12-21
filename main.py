@@ -1,12 +1,12 @@
-"""AI stocks versus Bitcoin one-liner, revised after Gemini review.
+"""AI stocks versus Bitcoin one-liner, Astra-reviewed.
 
-Gemini said compute beats speculation; the line commits to AI
-stocks and names what they actually sell."""
+Astra kept the clear thesis and replaced the familiar sell the
+story ending with a fresher treasure map image."""
 
 import os
 
 LINE = (
-    'AI stocks win the next 12 months: they sell the shovels, the power contracts and the invoices, while Bitcoin still has to sell the story.'
+    'AI stocks win the next 12 months: they sell the shovels, switches, servers, and power receipts; Bitcoin still has to convince everyone the treasure map is real.'
 )
 
 
